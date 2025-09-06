@@ -19,6 +19,10 @@ dependencyResolutionManagement {
     }
 }
 
+<<<<<<< HEAD
 rootProject.name = "My Application"
+=======
+rootProject.name = "BT2_MyInfo"
+>>>>>>> origin/myinfo
 include(":app")
  

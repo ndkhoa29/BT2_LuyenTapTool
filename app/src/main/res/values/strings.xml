@@ -1,3 +1,7 @@
 <resources>
+<<<<<<< HEAD
     <string name="app_name">My Application</string>
+=======
+    <string name="app_name">BT2_MyInfo</string>
+>>>>>>> origin/myinfo
 </resources>

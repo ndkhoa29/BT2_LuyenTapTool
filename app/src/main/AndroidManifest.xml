@@ -10,9 +10,15 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
+<<<<<<< HEAD
         android:theme="@style/Theme.MyApplication">
         <activity
             android:name=".MainActivity1"
+=======
+        android:theme="@style/Theme.BT2_MyInfo">
+        <activity
+            android:name=".MainActivity"
+>>>>>>> origin/myinfo
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

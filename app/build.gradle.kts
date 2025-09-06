@@ -3,11 +3,19 @@ plugins {
 }
 
 android {
+<<<<<<< HEAD
     namespace = "com.example.myapplication"
     compileSdk = 36
 
     defaultConfig {
         applicationId = "com.example.myapplication"
+=======
+    namespace = "com.example.bt2_myinfo"
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = "com.example.bt2_myinfo"
+>>>>>>> origin/myinfo
         minSdk = 24
         targetSdk = 36
         versionCode = 1
